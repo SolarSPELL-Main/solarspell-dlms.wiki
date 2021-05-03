@@ -1,6 +1,6 @@
 Mutating state with normal React SetState has a number of issues.
 
-1. setState works in an asynchronous fashion, where code run after the SetState call will not necessarily reflect the updated state. The way to run code after the state has actually been updated is to supply a callback function. Callback functions are being phased out for async/await because async/await is more developer friendly.
+1. setState works in an asynchronous fashion, where code run the line after the SetState call will not necessarily reflect the updated state. The way to run code after the state has actually been updated is to supply a callback function. Callback functions are being phased out for async/await because async/await is more developer friendly.
 2. setState is difficult to use with nested state. If you just want to modify bar in the following:
 ```
 interface State {
